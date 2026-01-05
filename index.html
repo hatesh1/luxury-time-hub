@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Time Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+        <div class="analog-clock-section">
+            <div class="analog-clock">
+                <div class="number-container">
+                    <div class="number" style="--num-rotation: 30deg;"><span>1</span></div>
+                    <div class="number" style="--num-rotation: 60deg;"><span>2</span></div>
+                    <div class="number" style="--num-rotation: 90deg;"><span>3</span></div>
+                    <div class="number" style="--num-rotation: 120deg;"><span>4</span></div>
+                    <div class="number" style="--num-rotation: 150deg;"><span>5</span></div>
+                    <div class="number" style="--num-rotation: 180deg;"><span>6</span></div>
+                    <div class="number" style="--num-rotation: 210deg;"><span>7</span></div>
+                    <div class="number" style="--num-rotation: 240deg;"><span>8</span></div>
+                    <div class="number" style="--num-rotation: 270deg;"><span>9</span></div>
+                    <div class="number" style="--num-rotation: 300deg;"><span>10</span></div>
+                    <div class="number" style="--num-rotation: 330deg;"><span>11</span></div>
+                    <div class="number" style="--num-rotation: 0deg;"><span>12</span></div>
+                </div>
+                <div class="hand hour" id="hour-hand"></div>
+                <div class="hand minute" id="min-hand"></div>
+                <div class="hand second" id="sec-hand"></div>
+                <div class="center-pin"></div>
+            </div>
+            <p class="label-text">Luxury Analog Clock</p>
+        </div>
+
+        <div class="right-section">
+            <div class="card">
+                <h3>Digital Time</h3>
+                <div id="digital-time">00:00:00</div>
+                <div id="digital-date">Loading...</div>
+            </div>
+
+            <div class="card">
+                <h3>Stopwatch</h3>
+                <div id="stopwatch-display">00:00:00<small>.00</small></div>
+                <div class="stopwatch-buttons">
+                    <button onclick="startSW()">Start</button>
+                    <button onclick="stopSW()">Stop</button>
+                    <button onclick="resetSW()">Reset</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <audio id="tickSound" preload="auto">
+        <source src="./tik.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="app.mjs"></script>
+</body>
+
+</html>
